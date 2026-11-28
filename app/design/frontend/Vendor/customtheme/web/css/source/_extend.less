@@ -1,0 +1,25 @@
+// /**
+//  * Copyright © Vendor. All rights reserved.
+//  */
+
+//
+//  Variables
+//  _____________________________________________
+
+//  Same colour as the bottom stripe of the logo
+@vendor-product-page-title__color: #ce1126;
+
+//
+//  Common
+//  _____________________________________________
+
+& when (@media-common = true) {
+    //  Product page title
+    body.catalog-product-view {
+        .page-title-wrapper.product {
+            .page-title {
+                .lib-css(color, @vendor-product-page-title__color);
+            }
+        }
+    }
+}
