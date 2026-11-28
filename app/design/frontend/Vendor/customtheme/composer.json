@@ -1,0 +1,17 @@
+{
+    "name": "vendor/theme-frontend-customtheme",
+    "description": "Custom storefront theme based on Magento Luma.",
+    "type": "magento2-theme",
+    "version": "1.0.0",
+    "license": "proprietary",
+    "require": {
+        "php": "~8.3.0||~8.4.0||~8.5.0",
+        "magento/framework": "*",
+        "magento/theme-frontend-luma": "*"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ]
+    }
+}
