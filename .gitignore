@@ -72,3 +72,10 @@ atlassian*
 /generated/*
 !/generated/.htaccess
 .DS_Store
+
+# Composer credentials for repo.magento.com
+/auth.json
+
+# Database dumps
+*.sql
+*.sql.gz
