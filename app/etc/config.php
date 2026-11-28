@@ -386,6 +386,7 @@ return [
         'PayPal_BraintreeGiftWrapping' => 1,
         'PayPal_BraintreeGraphQl' => 1,
         'PayPal_BraintreeReward' => 1,
-        'Vendor_HelloWorld' => 1
+        'Vendor_HelloWorld' => 1,
+        'Vendor_ProductDescription' => 1
     ]
 ];

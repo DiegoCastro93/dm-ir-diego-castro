@@ -1,0 +1,20 @@
+{
+    "name": "vendor/module-product-description",
+    "description": "Appends a custom note to the product description on the storefront product page.",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": "proprietary",
+    "require": {
+        "php": "~8.3.0||~8.4.0||~8.5.0",
+        "magento/framework": "*",
+        "magento/module-catalog": "*"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Vendor\\ProductDescription\\": ""
+        }
+    }
+}
